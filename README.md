@@ -1,6 +1,6 @@
 # LinguaTree
 
-A phone-first website that teaches linguistics to learners below university level, built as a Sydney Grammar School capstone project by Lucas Wei.
+A phone-first website that teaches linguistics to learners below university level.
 
 **Try it:** https://wucaslei.github.io/linguatree/ (best on a phone, or a narrow browser window)
 
